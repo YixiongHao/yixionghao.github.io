@@ -46,6 +46,7 @@ HTML/CSS only (no frameworks unless justified)
 - resources/index.html
 - build-milestones.py (generator for the unlisted milestones page, see below)
 - example-milestones/ (unlisted page: index.html, milestones.json, milestones.css, milestones.js)
+- cv/yixiong-hao-cv.pdf (unlisted full CV, exported from a Claude Docs doc; not linked from any page)
 
 ## example-milestones (unlisted)
 
